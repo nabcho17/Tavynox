@@ -39,5 +39,4 @@ Access system controls through Tavynox's own Quick Settings interface.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b14f2e66-749e-4ed9-88c1-ef29b6718969" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75607e44-597b-49f7-a888-083baac6492f" />
 
-<img width="1920" height="1080" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/7e25f2d3-b174-4956-ab45-7db8ceb5d15a" />
 
